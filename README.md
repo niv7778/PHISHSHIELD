@@ -194,4 +194,3 @@ The Flask backend handles incoming requests and coordinates the detection and vo
 To build an accessible, AI-powered security assistant that helps users identify phishing attempts and suspicious digital media through a familiar messaging platform, while improving accessibility through multilingual voice interaction.
 
 
-⭐ If you find this project interesting, consider giving the repository a star!
